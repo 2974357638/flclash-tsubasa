@@ -31,3 +31,14 @@ APK SHA-256：`821872c5f9058b97718c93d80649099317f33cb3f665d6e9d55c86a042f24c13`
 
 - [FlClash](https://github.com/concord-net/FlClash) v0.9.5
 - [Tsubasa](https://github.com/AFK-in-RL/tsubasa) v1.310.34
+
+
+## 多客户端连接
+
+手机和电脑同时连接同一 Tsubasa 服务端时，请在 VPS 的服务端配置文件（例如 `/etc/tsubasa/exit.toml`）顶层设置：
+
+```toml
+multi = true
+```
+
+保存后重启对应的 Tsubasa 服务使配置生效。未开启时为单客户端模式，多设备同时连接会互相踢下线。
