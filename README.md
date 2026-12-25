@@ -1,4 +1,4 @@
-# FlClash Tsubasa Android 定制版
+# FlClash Tsubasa Android
 
 基于 FlClash v0.9.5 的个人定制版本，保留原有 Flutter 界面，重编并替换 Go Mihomo 内核 `libclash.so`，增加 `tsubasa` 和 `tsubasa-tun` 出站支持。
 
